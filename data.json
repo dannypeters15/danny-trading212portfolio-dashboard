@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-17T01:54:11Z",
-  "gbpusd": 1.2765,
-  "eurusd": 1.0679,
-  "gbpeur": 1.1953,
+  "lastUpdated": "2026-12-18T00:56:19Z",
+  "gbpusd": 1.26,
+  "eurusd": 1.08,
+  "gbpeur": 1.1667,
   "tickers": {
     "APLD": {
       "price": 11.0,
@@ -12,16 +12,16 @@
       "athPrice": 49.65,
       "sector": "Technology",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
+        "1D": 5.27,
+        "1W": -0.52,
+        "1M": -18.57,
+        "3M": -56.1,
+        "6M": -75.14,
+        "1Y": -47.36,
+        "3Y": 75.19,
         "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "ORCL": {
       "price": 112.42,
@@ -31,16 +31,16 @@
       "athPrice": 323.4337,
       "sector": "Technology",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 6.75,
+        "1W": 24.03,
+        "1M": 4.36,
+        "3M": -20.01,
+        "6M": -34.41,
+        "1Y": -31.85,
+        "3Y": 18.41,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "IREN": {
       "price": 12.29,
@@ -50,16 +50,16 @@
       "athPrice": 76.41,
       "sector": "Financial Services",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 7.32,
+        "1W": -4.0,
+        "1M": -16.55,
+        "3M": -69.66,
+        "6M": -78.0,
+        "1Y": -60.95,
+        "3Y": 119.83,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "MSFT": {
       "price": 422.29,
@@ -69,16 +69,16 @@
       "athPrice": 554.7284,
       "sector": "Technology",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 4.0,
+        "1W": -0.54,
+        "1M": -13.08,
+        "3M": -11.59,
+        "6M": 16.2,
+        "1Y": -6.99,
+        "3Y": 20.61,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "ADBE": {
       "price": 201.28,
@@ -88,16 +88,16 @@
       "athPrice": 688.37,
       "sector": "Technology",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 0.58,
+        "1W": -0.77,
+        "1M": -14.05,
+        "3M": -19.88,
+        "6M": 3.74,
+        "1Y": -42.92,
+        "3Y": -66.21,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "GOOGL": {
       "price": 266.0,
@@ -107,16 +107,16 @@
       "athPrice": 401.8112,
       "sector": "Communication Services",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 5.23,
+        "1W": 2.92,
+        "1M": -0.02,
+        "3M": -19.35,
+        "6M": -23.83,
+        "1Y": -5.41,
+        "3Y": 108.25,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "AMZN": {
       "price": 250.29,
@@ -126,16 +126,16 @@
       "athPrice": 284.02,
       "sector": "Consumer Cyclical",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 3.65,
+        "1W": 3.82,
+        "1M": 0.6,
+        "3M": 3.28,
+        "6M": 6.15,
+        "1Y": 17.25,
+        "3Y": 68.38,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "SNAP": {
       "price": 5.31,
@@ -145,16 +145,16 @@
       "athPrice": 83.11,
       "sector": "Communication Services",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 5.08,
+        "1W": 6.49,
+        "1M": 1.45,
+        "3M": -1.24,
+        "6M": 19.74,
+        "1Y": -25.6,
+        "3Y": -67.22,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "NFLX": {
       "price": 59.6,
@@ -164,16 +164,16 @@
       "athPrice": 133.913,
       "sector": "Communication Services",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 1.48,
+        "1W": 0.82,
+        "1M": 1.34,
+        "3M": -19.69,
+        "6M": -21.84,
+        "1Y": -36.2,
+        "3Y": 24.41,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "ALOY": {
       "price": 3.215,
@@ -183,16 +183,16 @@
       "athPrice": 63.0,
       "sector": "Basic Materials",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 2.02,
+        "1W": -13.46,
+        "1M": -30.29,
+        "3M": -60.24,
+        "6M": -81.55,
+        "1Y": -56.61,
+        "3Y": 19.27,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "FLY": {
       "price": 17.85,
@@ -202,16 +202,16 @@
       "athPrice": 60.35,
       "sector": "Industrials",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
+        "1D": 6.16,
+        "1W": -7.15,
+        "1M": -11.66,
+        "3M": -12.75,
+        "6M": -38.77,
+        "1Y": 2.27,
         "3Y": null,
         "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "AVAV": {
       "price": 123.46,
@@ -221,16 +221,16 @@
       "athPrice": 409.83,
       "sector": "Industrials",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 8.47,
+        "1W": -4.23,
+        "1M": 28.25,
+        "3M": -18.03,
+        "6M": -21.04,
+        "1Y": -41.55,
+        "3Y": 6.44,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "SMR": {
       "price": 2.65,
@@ -240,16 +240,16 @@
       "athPrice": 53.43,
       "sector": "Industrials",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
+        "1D": 1.13,
+        "1W": -3.6,
+        "1M": -34.47,
+        "3M": -70.35,
+        "6M": -77.17,
+        "1Y": -82.96,
+        "3Y": -21.18,
         "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "OKLO": {
       "price": 18.6,
@@ -259,16 +259,16 @@
       "athPrice": 174.14,
       "sector": "Utilities",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 8.71,
+        "1W": 9.89,
+        "1M": -9.61,
+        "3M": -49.0,
+        "6M": -66.94,
+        "1Y": -73.37,
+        "3Y": 90.22,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "LTBR": {
       "price": 2.895,
@@ -278,16 +278,16 @@
       "athPrice": 1494.0,
       "sector": "Industrials",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 20.69,
+        "1W": 7.03,
+        "1M": -6.67,
+        "3M": -48.68,
+        "6M": -64.39,
+        "1Y": -73.14,
+        "3Y": 8.36,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "NVA": {
       "price": 2.23,
@@ -297,16 +297,16 @@
       "athPrice": 14.368,
       "sector": "Basic Materials",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
+        "1D": 9.42,
+        "1W": -3.94,
+        "1M": -11.91,
+        "3M": -60.65,
+        "6M": -57.64,
+        "1Y": -70.02,
         "3Y": null,
         "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "UEC": {
       "price": 5.15,
@@ -316,16 +316,16 @@
       "athPrice": 20.14,
       "sector": "Energy",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 6.99,
+        "1W": 9.11,
+        "1M": -9.23,
+        "3M": -45.55,
+        "6M": -54.12,
+        "1Y": -52.17,
+        "3Y": -14.71,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "LEU": {
       "price": 69.2,
@@ -335,16 +335,16 @@
       "athPrice": 6821.4287,
       "sector": "Energy",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 7.1,
+        "1W": -0.19,
+        "1M": -21.32,
+        "3M": -50.54,
+        "6M": -61.28,
+        "1Y": -66.48,
+        "3Y": 38.24,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "NVDA": {
       "price": 123.28,
@@ -354,16 +354,16 @@
       "athPrice": 238.8582,
       "sector": "Technology",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 11.75,
+        "1W": 9.72,
+        "1M": -11.24,
+        "3M": -37.09,
+        "6M": -34.43,
+        "1Y": -19.09,
+        "3Y": 176.35,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "AVGO": {
       "price": 360.68,
@@ -373,16 +373,16 @@
       "athPrice": 479.9351,
       "sector": "Technology",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 7.87,
+        "1W": 20.58,
+        "1M": 13.89,
+        "3M": 12.23,
+        "6M": -5.1,
+        "1Y": 20.22,
+        "3Y": 250.38,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "PLTR": {
       "price": 182.96,
@@ -392,16 +392,16 @@
       "athPrice": 209.05,
       "sector": "Technology",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 6.47,
+        "1W": 7.7,
+        "1M": 24.43,
+        "3M": 10.53,
+        "6M": 51.63,
+        "1Y": 9.88,
+        "3Y": 991.93,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "CRWV": {
       "price": 47.16,
@@ -411,16 +411,16 @@
       "athPrice": 183.58,
       "sector": "Technology",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
+        "1D": 9.44,
+        "1W": 17.48,
+        "1M": 3.45,
+        "3M": -35.39,
+        "6M": -56.24,
+        "1Y": -20.05,
         "3Y": null,
         "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "NOW": {
       "price": 75.91,
@@ -430,16 +430,16 @@
       "athPrice": 234.078,
       "sector": "Technology",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 4.26,
+        "1W": -1.01,
+        "1M": -14.81,
+        "3M": -42.85,
+        "6M": -16.73,
+        "1Y": -49.42,
+        "3Y": -43.77,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "TTWO": {
       "price": 201.58,
@@ -449,16 +449,16 @@
       "athPrice": 262.29,
       "sector": "Communication Services",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 1.94,
+        "1W": -8.99,
+        "1M": 0.76,
+        "3M": -2.44,
+        "6M": -14.12,
+        "1Y": -14.57,
+        "3Y": 29.59,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "XE": {
       "price": 8.3,
@@ -468,512 +468,512 @@
       "athPrice": 35.98,
       "sector": "Industrials",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
+        "1D": 5.78,
+        "1W": 16.29,
+        "1M": -13.24,
+        "3M": -46.23,
+        "6M": -59.28,
         "1Y": null,
         "3Y": null,
         "5Y": null
       },
-      "stale": false
+      "stale": true
     }
   },
   "watchlist": {
     "TSLA": {
       "price": 363.56,
       "currency": "USD",
-      "mktCapB": 1437.065,
+      "mktCapB": null,
       "analystTarget": 406.72,
       "athPrice": 489.88,
       "sector": "Consumer Cyclical",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 3.43,
+        "1W": 8.09,
+        "1M": -1.07,
+        "3M": 2.68,
+        "6M": -6.11,
+        "1Y": -19.52,
+        "3Y": 49.17,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "UEC": {
       "price": 5.15,
       "currency": "USD",
-      "mktCapB": 2.553,
+      "mktCapB": null,
       "analystTarget": 13.14,
       "athPrice": 20.14,
       "sector": "Energy",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 6.99,
+        "1W": 9.11,
+        "1M": -9.23,
+        "3M": -45.55,
+        "6M": -54.12,
+        "1Y": -52.17,
+        "3Y": -14.71,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "SMR": {
       "price": 2.65,
       "currency": "USD",
-      "mktCapB": 1.088,
+      "mktCapB": null,
       "analystTarget": 7.32,
       "athPrice": 53.43,
       "sector": "Industrials",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
+        "1D": 1.13,
+        "1W": -3.6,
+        "1M": -34.47,
+        "3M": -70.35,
+        "6M": -77.17,
+        "1Y": -82.96,
+        "3Y": -21.18,
         "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "LTBR": {
       "price": 2.895,
       "currency": "USD",
-      "mktCapB": 0.112,
+      "mktCapB": null,
       "analystTarget": 3.5,
       "athPrice": 1494.0,
       "sector": "Industrials",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 20.69,
+        "1W": 7.03,
+        "1M": -6.67,
+        "3M": -48.68,
+        "6M": -64.39,
+        "1Y": -73.14,
+        "3Y": 8.36,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "UUUU": {
       "price": 5.14,
       "currency": "USD",
-      "mktCapB": 1.361,
+      "mktCapB": null,
       "analystTarget": 17.38,
       "athPrice": 235.0,
       "sector": "Energy",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 8.56,
+        "1W": 6.49,
+        "1M": -5.9,
+        "3M": -53.42,
+        "6M": -66.3,
+        "1Y": -58.57,
+        "3Y": -23.67,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "IREN": {
       "price": 12.29,
       "currency": "USD",
-      "mktCapB": 5.215,
+      "mktCapB": null,
       "analystTarget": 49.72,
       "athPrice": 76.41,
       "sector": "Financial Services",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 7.32,
+        "1W": -4.0,
+        "1M": -16.55,
+        "3M": -69.66,
+        "6M": -78.0,
+        "1Y": -60.95,
+        "3Y": 119.83,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "AAPL": {
       "price": 326.57,
       "currency": "USD",
-      "mktCapB": 4745.775,
+      "mktCapB": null,
       "analystTarget": 350.33,
       "athPrice": 358.54,
       "sector": "Technology",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 0.66,
+        "1W": -3.72,
+        "1M": -6.59,
+        "3M": -2.38,
+        "6M": 10.49,
+        "1Y": 21.35,
+        "3Y": 69.99,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "ORCL": {
       "price": 112.42,
       "currency": "USD",
-      "mktCapB": 350.493,
+      "mktCapB": null,
       "analystTarget": 204.36,
       "athPrice": 323.4337,
       "sector": "Technology",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 6.75,
+        "1W": 24.03,
+        "1M": 4.36,
+        "3M": -20.01,
+        "6M": -34.41,
+        "1Y": -31.85,
+        "3Y": 18.41,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "MSFT": {
       "price": 422.29,
       "currency": "USD",
-      "mktCapB": 3136.008,
+      "mktCapB": null,
       "analystTarget": 634.7,
       "athPrice": 554.7284,
       "sector": "Technology",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 4.0,
+        "1W": -0.54,
+        "1M": -13.08,
+        "3M": -11.59,
+        "6M": 16.2,
+        "1Y": -6.99,
+        "3Y": 20.61,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "AMZN": {
       "price": 250.29,
       "currency": "USD",
-      "mktCapB": 2706.42,
+      "mktCapB": null,
       "analystTarget": 327.2,
       "athPrice": 284.02,
       "sector": "Consumer Cyclical",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 3.65,
+        "1W": 3.82,
+        "1M": 0.6,
+        "3M": 3.28,
+        "6M": 6.15,
+        "1Y": 17.25,
+        "3Y": 68.38,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "GOOG": {
       "price": 261.96,
       "currency": "USD",
-      "mktCapB": 3220.536,
+      "mktCapB": null,
       "analystTarget": 389.2,
       "athPrice": 398.2301,
       "sector": "Communication Services",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 5.09,
+        "1W": 2.59,
+        "1M": -0.75,
+        "3M": -19.84,
+        "6M": -24.98,
+        "1Y": -7.39,
+        "3Y": 102.72,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "AVGO": {
       "price": 360.68,
       "currency": "USD",
-      "mktCapB": 1721.753,
+      "mktCapB": null,
       "analystTarget": 502.07,
       "athPrice": 479.9351,
       "sector": "Technology",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 7.87,
+        "1W": 20.58,
+        "1M": 13.89,
+        "3M": 12.23,
+        "6M": -5.1,
+        "1Y": 20.22,
+        "3Y": 250.38,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "SOFI": {
       "price": 11.98,
       "currency": "USD",
-      "mktCapB": 15.548,
+      "mktCapB": null,
       "analystTarget": 20.47,
       "athPrice": 32.21,
       "sector": "Financial Services",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 5.26,
+        "1W": -0.32,
+        "1M": -11.69,
+        "3M": -24.63,
+        "6M": -29.59,
+        "1Y": -50.1,
+        "3Y": 30.54,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "NVDA": {
       "price": 123.28,
       "currency": "USD",
-      "mktCapB": 2958.72,
+      "mktCapB": null,
       "analystTarget": 232.07,
       "athPrice": 238.8582,
       "sector": "Technology",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 11.75,
+        "1W": 9.72,
+        "1M": -11.24,
+        "3M": -37.09,
+        "6M": -34.43,
+        "1Y": -19.09,
+        "3Y": 176.35,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "ALOY": {
       "price": 3.215,
       "currency": "USD",
-      "mktCapB": 0.224,
+      "mktCapB": null,
       "analystTarget": 12.0,
       "athPrice": 63.0,
       "sector": "Basic Materials",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 2.02,
+        "1W": -13.46,
+        "1M": -30.29,
+        "3M": -60.24,
+        "6M": -81.55,
+        "1Y": -56.61,
+        "3Y": 19.27,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "AVAV": {
       "price": 123.46,
       "currency": "USD",
-      "mktCapB": 6.274,
+      "mktCapB": null,
       "analystTarget": 202.36,
       "athPrice": 409.83,
       "sector": "Industrials",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 8.47,
+        "1W": -4.23,
+        "1M": 28.25,
+        "3M": -18.03,
+        "6M": -21.04,
+        "1Y": -41.55,
+        "3Y": 6.44,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "NFLX": {
       "price": 59.6,
       "currency": "USD",
-      "mktCapB": 244.737,
+      "mktCapB": null,
       "analystTarget": 83.7,
       "athPrice": 133.913,
       "sector": "Communication Services",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 1.48,
+        "1W": 0.82,
+        "1M": 1.34,
+        "3M": -19.69,
+        "6M": -21.84,
+        "1Y": -36.2,
+        "3Y": 24.41,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "APLD": {
       "price": 11.0,
       "currency": "USD",
-      "mktCapB": 3.326,
+      "mktCapB": null,
       "analystTarget": 50.53,
       "athPrice": 49.65,
       "sector": "Technology",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
+        "1D": 5.27,
+        "1W": -0.52,
+        "1M": -18.57,
+        "3M": -56.1,
+        "6M": -75.14,
+        "1Y": -47.36,
+        "3Y": 75.19,
         "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "FLY": {
       "price": 17.85,
       "currency": "USD",
-      "mktCapB": 3.066,
+      "mktCapB": null,
       "analystTarget": 36.0,
       "athPrice": 60.35,
       "sector": "Industrials",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
+        "1D": 6.16,
+        "1W": -7.15,
+        "1M": -11.66,
+        "3M": -12.75,
+        "6M": -38.77,
+        "1Y": 2.27,
         "3Y": null,
         "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "SNAP": {
       "price": 5.31,
       "currency": "USD",
-      "mktCapB": 9.168,
+      "mktCapB": null,
       "analystTarget": 6.88,
       "athPrice": 83.11,
       "sector": "Communication Services",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 5.08,
+        "1W": 6.49,
+        "1M": 1.45,
+        "3M": -1.24,
+        "6M": 19.74,
+        "1Y": -25.6,
+        "3Y": -67.22,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "HOOD": {
       "price": 64.6,
       "currency": "USD",
-      "mktCapB": 58.172,
+      "mktCapB": null,
       "analystTarget": 119.29,
       "athPrice": 152.46,
       "sector": "Financial Services",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 12.12,
+        "1W": 4.67,
+        "1M": 4.68,
+        "3M": -34.04,
+        "6M": -33.03,
+        "1Y": -37.45,
+        "3Y": 507.12,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "NVA": {
       "price": 2.23,
       "currency": "USD",
-      "mktCapB": 0.085,
+      "mktCapB": null,
       "analystTarget": 10.0,
       "athPrice": 14.368,
       "sector": "Basic Materials",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
+        "1D": 9.42,
+        "1W": -3.94,
+        "1M": -11.91,
+        "3M": -60.65,
+        "6M": -57.64,
+        "1Y": -70.02,
         "3Y": null,
         "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "ADBE": {
       "price": 201.28,
       "currency": "USD",
-      "mktCapB": 78.338,
+      "mktCapB": null,
       "analystTarget": 232.0,
       "athPrice": 688.37,
       "sector": "Technology",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 0.58,
+        "1W": -0.77,
+        "1M": -14.05,
+        "3M": -19.88,
+        "6M": 3.74,
+        "1Y": -42.92,
+        "3Y": -66.21,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "TTWO": {
       "price": 201.58,
       "currency": "USD",
-      "mktCapB": 37.738,
+      "mktCapB": null,
       "analystTarget": 290.14,
       "athPrice": 262.29,
       "sector": "Communication Services",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 1.94,
+        "1W": -8.99,
+        "1M": 0.76,
+        "3M": -2.44,
+        "6M": -14.12,
+        "1Y": -14.57,
+        "3Y": 29.59,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "MSTR": {
       "price": 53.63,
       "currency": "USD",
-      "mktCapB": 23.363,
+      "mktCapB": null,
       "analystTarget": 224.27,
       "athPrice": 473.83,
       "sector": "Technology",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 9.64,
+        "1W": -8.6,
+        "1M": -39.07,
+        "3M": -55.54,
+        "6M": -47.75,
+        "1Y": -63.34,
+        "3Y": 2.82,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     },
     "NOW": {
       "price": 75.91,
       "currency": "USD",
-      "mktCapB": 78.788,
+      "mktCapB": null,
       "analystTarget": 149.78,
       "athPrice": 234.078,
       "sector": "Technology",
       "returns": {
-        "1D": NaN,
-        "1W": NaN,
-        "1M": NaN,
-        "3M": NaN,
-        "6M": NaN,
-        "1Y": NaN,
-        "3Y": NaN,
-        "5Y": NaN
+        "1D": 4.26,
+        "1W": -1.01,
+        "1M": -14.81,
+        "3M": -42.85,
+        "6M": -16.73,
+        "1Y": -49.42,
+        "3Y": -43.77,
+        "5Y": null
       },
-      "stale": false
+      "stale": true
     }
   }
 }
