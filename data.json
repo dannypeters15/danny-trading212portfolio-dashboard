@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-31T01:52:26Z",
-  "gbpusd": 1.2696,
-  "eurusd": 1.0599,
-  "gbpeur": 1.1978,
+  "lastUpdated": "2027-01-01T02:01:17Z",
+  "gbpusd": 1.2677,
+  "eurusd": 1.054,
+  "gbpeur": 1.2028,
   "tickers": {
     "APLD": {
-      "price": 10.94,
+      "price": 10.71,
       "currency": "USD",
-      "mktCapB": 3.308,
+      "mktCapB": 3.239,
       "analystTarget": 49.12,
       "athPrice": 49.65,
       "sector": "Technology",
@@ -24,11 +24,11 @@
       "stale": false
     },
     "ORCL": {
-      "price": 113.42,
+      "price": 111.04,
       "currency": "USD",
-      "mktCapB": 356.076,
+      "mktCapB": 348.604,
       "analystTarget": 204.25,
-      "athPrice": 323.4337,
+      "athPrice": 323.4338,
       "sector": "Technology",
       "returns": {
         "1D": NaN,
@@ -38,15 +38,15 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "IREN": {
-      "price": 13.04,
+      "price": 12.63,
       "currency": "USD",
-      "mktCapB": 5.534,
-      "analystTarget": 48.15,
+      "mktCapB": 5.36,
+      "analystTarget": 47.67,
       "athPrice": 76.41,
       "sector": "Financial Services",
       "returns": {
@@ -57,14 +57,14 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "MSFT": {
-      "price": 462.17,
+      "price": 457.31,
       "currency": "USD",
-      "mktCapB": 3432.164,
+      "mktCapB": 3396.073,
       "analystTarget": 635.32,
       "athPrice": 554.7284,
       "sector": "Technology",
@@ -76,14 +76,14 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "ADBE": {
-      "price": 201.79,
+      "price": 202.2,
       "currency": "USD",
-      "mktCapB": 78.537,
+      "mktCapB": 78.696,
       "analystTarget": 232.39,
       "athPrice": 688.37,
       "sector": "Technology",
@@ -95,14 +95,14 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "GOOGL": {
-      "price": 282.05,
+      "price": 281.25,
       "currency": "USD",
-      "mktCapB": 3467.522,
+      "mktCapB": 3457.687,
       "analystTarget": 393.44,
       "athPrice": 401.8112,
       "sector": "Communication Services",
@@ -114,14 +114,14 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "AMZN": {
-      "price": 271.84,
+      "price": 270.02,
       "currency": "USD",
-      "mktCapB": 2939.443,
+      "mktCapB": 2919.763,
       "analystTarget": 327.2,
       "athPrice": 284.02,
       "sector": "Consumer Cyclical",
@@ -133,14 +133,14 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "SNAP": {
-      "price": 5.9,
+      "price": 5.66,
       "currency": "USD",
-      "mktCapB": 10.187,
+      "mktCapB": 9.772,
       "analystTarget": 6.88,
       "athPrice": 83.11,
       "sector": "Communication Services",
@@ -152,14 +152,14 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "NFLX": {
-      "price": 62.28,
+      "price": 62.34,
       "currency": "USD",
-      "mktCapB": 255.742,
+      "mktCapB": 255.988,
       "analystTarget": 83.24,
       "athPrice": 133.913,
       "sector": "Communication Services",
@@ -171,14 +171,14 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "ALOY": {
-      "price": 5.11,
+      "price": 5.22,
       "currency": "USD",
-      "mktCapB": 0.358,
+      "mktCapB": 0.365,
       "analystTarget": 12.0,
       "athPrice": 63.0,
       "sector": "Basic Materials",
@@ -190,14 +190,14 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "FLY": {
-      "price": 18.58,
+      "price": 18.28,
       "currency": "USD",
-      "mktCapB": 3.191,
+      "mktCapB": 3.14,
       "analystTarget": 35.15,
       "athPrice": 60.35,
       "sector": "Industrials",
@@ -214,9 +214,9 @@
       "stale": false
     },
     "AVAV": {
-      "price": 128.67,
+      "price": 127.37,
       "currency": "USD",
-      "mktCapB": 6.539,
+      "mktCapB": 6.473,
       "analystTarget": 199.2,
       "athPrice": 409.83,
       "sector": "Industrials",
@@ -228,14 +228,14 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "SMR": {
-      "price": 2.85,
+      "price": 2.86,
       "currency": "USD",
-      "mktCapB": 1.17,
+      "mktCapB": 1.174,
       "analystTarget": 7.32,
       "athPrice": 53.43,
       "sector": "Industrials",
@@ -252,9 +252,9 @@
       "stale": false
     },
     "OKLO": {
-      "price": 19.45,
+      "price": 19.24,
       "currency": "USD",
-      "mktCapB": 3.798,
+      "mktCapB": 3.757,
       "analystTarget": 46.78,
       "athPrice": 174.14,
       "sector": "Utilities",
@@ -266,14 +266,14 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "LTBR": {
-      "price": 3.68,
+      "price": 3.63,
       "currency": "USD",
-      "mktCapB": 0.143,
+      "mktCapB": 0.141,
       "analystTarget": 3.5,
       "athPrice": 1494.0,
       "sector": "Industrials",
@@ -285,14 +285,14 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "NVA": {
-      "price": 2.87,
+      "price": 2.96,
       "currency": "USD",
-      "mktCapB": 0.11,
+      "mktCapB": 0.113,
       "analystTarget": 10.0,
       "athPrice": 14.368,
       "sector": "Basic Materials",
@@ -309,9 +309,9 @@
       "stale": false
     },
     "UEC": {
-      "price": 5.48,
+      "price": 5.55,
       "currency": "USD",
-      "mktCapB": 2.716,
+      "mktCapB": 2.751,
       "analystTarget": 12.5,
       "athPrice": 20.14,
       "sector": "Energy",
@@ -323,14 +323,14 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "LEU": {
-      "price": 76.7,
+      "price": 75.8,
       "currency": "USD",
-      "mktCapB": 1.581,
+      "mktCapB": 1.563,
       "analystTarget": 152.74,
       "athPrice": 6821.4287,
       "sector": "Energy",
@@ -342,14 +342,14 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "NVDA": {
-      "price": 136.67,
+      "price": 134.85,
       "currency": "USD",
-      "mktCapB": 3280.08,
+      "mktCapB": 3236.4,
       "analystTarget": 231.9,
       "athPrice": 238.8582,
       "sector": "Technology",
@@ -361,15 +361,15 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "AVGO": {
-      "price": 393.69,
+      "price": 386.85,
       "currency": "USD",
-      "mktCapB": 1883.404,
-      "analystTarget": 502.07,
+      "mktCapB": 1850.681,
+      "analystTarget": 504.28,
       "athPrice": 479.0515,
       "sector": "Technology",
       "returns": {
@@ -380,16 +380,16 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "PLTR": {
-      "price": 212.92,
+      "price": 210.54,
       "currency": "USD",
-      "mktCapB": 513.03,
+      "mktCapB": 507.296,
       "analystTarget": 224.84,
-      "athPrice": 209.05,
+      "athPrice": 212.92,
       "sector": "Technology",
       "returns": {
         "1D": NaN,
@@ -399,14 +399,14 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "CRWV": {
-      "price": 53.82,
+      "price": 51.57,
       "currency": "USD",
-      "mktCapB": 30.307,
+      "mktCapB": 29.04,
       "analystTarget": 105.68,
       "athPrice": 183.58,
       "sector": "Technology",
@@ -423,9 +423,9 @@
       "stale": false
     },
     "NOW": {
-      "price": 81.02,
+      "price": 81.63,
       "currency": "USD",
-      "mktCapB": 84.092,
+      "mktCapB": 84.725,
       "analystTarget": 147.78,
       "athPrice": 234.078,
       "sector": "Technology",
@@ -437,14 +437,14 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "TTWO": {
-      "price": 205.78,
+      "price": 204.85,
       "currency": "USD",
-      "mktCapB": 38.525,
+      "mktCapB": 38.351,
       "analystTarget": 290.55,
       "athPrice": 262.29,
       "sector": "Communication Services",
@@ -456,14 +456,14 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "XE": {
-      "price": 10.44,
+      "price": 10.34,
       "currency": "USD",
-      "mktCapB": 4.242,
+      "mktCapB": 4.202,
       "analystTarget": 19.54,
       "athPrice": 35.98,
       "sector": "Industrials",
@@ -482,9 +482,9 @@
   },
   "watchlist": {
     "TSLA": {
-      "price": 387.54,
+      "price": 389.99,
       "currency": "USD",
-      "mktCapB": 1531.852,
+      "mktCapB": 1541.536,
       "analystTarget": 407.37,
       "athPrice": 489.88,
       "sector": "Consumer Cyclical",
@@ -496,14 +496,14 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "UEC": {
-      "price": 5.48,
+      "price": 5.55,
       "currency": "USD",
-      "mktCapB": 2.716,
+      "mktCapB": 2.751,
       "analystTarget": 12.5,
       "athPrice": 20.14,
       "sector": "Energy",
@@ -515,14 +515,14 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "SMR": {
-      "price": 2.85,
+      "price": 2.86,
       "currency": "USD",
-      "mktCapB": 1.17,
+      "mktCapB": 1.174,
       "analystTarget": 7.32,
       "athPrice": 53.43,
       "sector": "Industrials",
@@ -539,9 +539,9 @@
       "stale": false
     },
     "LTBR": {
-      "price": 3.68,
+      "price": 3.63,
       "currency": "USD",
-      "mktCapB": 0.143,
+      "mktCapB": 0.141,
       "analystTarget": 3.5,
       "athPrice": 1494.0,
       "sector": "Industrials",
@@ -553,14 +553,14 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "UUUU": {
-      "price": 6.64,
+      "price": 6.56,
       "currency": "USD",
-      "mktCapB": 1.758,
+      "mktCapB": 1.737,
       "analystTarget": 17.38,
       "athPrice": 235.0,
       "sector": "Energy",
@@ -572,15 +572,15 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "IREN": {
-      "price": 13.04,
+      "price": 12.63,
       "currency": "USD",
-      "mktCapB": 5.534,
-      "analystTarget": 48.15,
+      "mktCapB": 5.36,
+      "analystTarget": 47.67,
       "athPrice": 76.41,
       "sector": "Financial Services",
       "returns": {
@@ -591,14 +591,14 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "AAPL": {
-      "price": 339.98,
+      "price": 337.33,
       "currency": "USD",
-      "mktCapB": 4940.652,
+      "mktCapB": 4902.141,
       "analystTarget": 350.33,
       "athPrice": 358.54,
       "sector": "Technology",
@@ -610,14 +610,14 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "ORCL": {
-      "price": 113.42,
+      "price": 111.04,
       "currency": "USD",
-      "mktCapB": 356.076,
+      "mktCapB": 348.604,
       "analystTarget": 204.25,
       "athPrice": 323.4337,
       "sector": "Technology",
@@ -629,14 +629,14 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "MSFT": {
-      "price": 462.17,
+      "price": 457.31,
       "currency": "USD",
-      "mktCapB": 3432.164,
+      "mktCapB": 3396.073,
       "analystTarget": 635.32,
       "athPrice": 554.7284,
       "sector": "Technology",
@@ -648,14 +648,14 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "AMZN": {
-      "price": 271.84,
+      "price": 270.02,
       "currency": "USD",
-      "mktCapB": 2939.443,
+      "mktCapB": 2919.763,
       "analystTarget": 327.2,
       "athPrice": 284.02,
       "sector": "Consumer Cyclical",
@@ -667,16 +667,16 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "GOOG": {
-      "price": 278.39,
+      "price": 277.68,
       "currency": "USD",
-      "mktCapB": 3422.527,
+      "mktCapB": 3413.798,
       "analystTarget": 389.87,
-      "athPrice": 398.2301,
+      "athPrice": 398.23,
       "sector": "Communication Services",
       "returns": {
         "1D": NaN,
@@ -686,15 +686,15 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "AVGO": {
-      "price": 393.69,
+      "price": 386.85,
       "currency": "USD",
-      "mktCapB": 1883.404,
-      "analystTarget": 502.07,
+      "mktCapB": 1850.681,
+      "analystTarget": 504.28,
       "athPrice": 479.0515,
       "sector": "Technology",
       "returns": {
@@ -705,14 +705,14 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "SOFI": {
-      "price": 12.7,
+      "price": 12.65,
       "currency": "USD",
-      "mktCapB": 16.483,
+      "mktCapB": 16.418,
       "analystTarget": 20.38,
       "athPrice": 32.21,
       "sector": "Financial Services",
@@ -724,14 +724,14 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "NVDA": {
-      "price": 136.67,
+      "price": 134.85,
       "currency": "USD",
-      "mktCapB": 3280.08,
+      "mktCapB": 3236.4,
       "analystTarget": 231.9,
       "athPrice": 238.8582,
       "sector": "Technology",
@@ -743,14 +743,14 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "ALOY": {
-      "price": 5.11,
+      "price": 5.22,
       "currency": "USD",
-      "mktCapB": 0.358,
+      "mktCapB": 0.365,
       "analystTarget": 12.0,
       "athPrice": 63.0,
       "sector": "Basic Materials",
@@ -762,14 +762,14 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "AVAV": {
-      "price": 128.67,
+      "price": 127.37,
       "currency": "USD",
-      "mktCapB": 6.539,
+      "mktCapB": 6.473,
       "analystTarget": 199.2,
       "athPrice": 409.83,
       "sector": "Industrials",
@@ -781,14 +781,14 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "NFLX": {
-      "price": 62.28,
+      "price": 62.34,
       "currency": "USD",
-      "mktCapB": 255.742,
+      "mktCapB": 255.988,
       "analystTarget": 83.24,
       "athPrice": 133.913,
       "sector": "Communication Services",
@@ -800,14 +800,14 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "APLD": {
-      "price": 10.94,
+      "price": 10.71,
       "currency": "USD",
-      "mktCapB": 3.308,
+      "mktCapB": 3.239,
       "analystTarget": 49.12,
       "athPrice": 49.65,
       "sector": "Technology",
@@ -824,9 +824,9 @@
       "stale": false
     },
     "FLY": {
-      "price": 18.58,
+      "price": 18.28,
       "currency": "USD",
-      "mktCapB": 3.191,
+      "mktCapB": 3.14,
       "analystTarget": 35.15,
       "athPrice": 60.35,
       "sector": "Industrials",
@@ -843,9 +843,9 @@
       "stale": false
     },
     "SNAP": {
-      "price": 5.9,
+      "price": 5.66,
       "currency": "USD",
-      "mktCapB": 10.187,
+      "mktCapB": 9.772,
       "analystTarget": 6.88,
       "athPrice": 83.11,
       "sector": "Communication Services",
@@ -857,15 +857,15 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "HOOD": {
-      "price": 70.28,
+      "price": 69.96,
       "currency": "USD",
-      "mktCapB": 63.287,
-      "analystTarget": 115.81,
+      "mktCapB": 62.998,
+      "analystTarget": 114.72,
       "athPrice": 152.46,
       "sector": "Financial Services",
       "returns": {
@@ -876,14 +876,14 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "NVA": {
-      "price": 2.87,
+      "price": 2.96,
       "currency": "USD",
-      "mktCapB": 0.11,
+      "mktCapB": 0.113,
       "analystTarget": 10.0,
       "athPrice": 14.368,
       "sector": "Basic Materials",
@@ -900,9 +900,9 @@
       "stale": false
     },
     "ADBE": {
-      "price": 201.79,
+      "price": 202.2,
       "currency": "USD",
-      "mktCapB": 78.537,
+      "mktCapB": 78.696,
       "analystTarget": 232.39,
       "athPrice": 688.37,
       "sector": "Technology",
@@ -914,14 +914,14 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "TTWO": {
-      "price": 205.78,
+      "price": 204.85,
       "currency": "USD",
-      "mktCapB": 38.525,
+      "mktCapB": 38.351,
       "analystTarget": 290.55,
       "athPrice": 262.29,
       "sector": "Communication Services",
@@ -933,14 +933,14 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "MSTR": {
-      "price": 62.42,
+      "price": 64.1,
       "currency": "USD",
-      "mktCapB": 27.496,
+      "mktCapB": 28.236,
       "analystTarget": 204.67,
       "athPrice": 473.83,
       "sector": "Technology",
@@ -952,14 +952,14 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     },
     "NOW": {
-      "price": 81.02,
+      "price": 81.63,
       "currency": "USD",
-      "mktCapB": 84.092,
+      "mktCapB": 84.725,
       "analystTarget": 147.78,
       "athPrice": 234.078,
       "sector": "Technology",
@@ -971,7 +971,7 @@
         "6M": NaN,
         "1Y": NaN,
         "3Y": NaN,
-        "5Y": NaN
+        "5Y": null
       },
       "stale": false
     }
